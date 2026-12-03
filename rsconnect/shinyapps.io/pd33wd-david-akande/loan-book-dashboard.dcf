@@ -1,0 +1,11 @@
+name: loan-book-dashboard
+title:
+username: pd33wd-david-akande
+account: pd33wd-david-akande
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18578116
+appGuid:
+bundleId: 12899762
+url: https://pd33wd-david-akande.shinyapps.io/loan-book-dashboard/
+version: 1
