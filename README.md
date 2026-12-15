@@ -2,7 +2,7 @@
 
 An R Shiny dashboard that turns a loan book into a short list of decisions. Each one has the evidence behind it, an owner, a due date, the dollars at stake and an honest confidence level.
 
-**Live app:** https://YOUR-ACCOUNT.shinyapps.io/loan-book-dashboard/
+**Live app:** https://pd33wd-david-akande.shinyapps.io/loan-book-dashboard/
 
 > The bundled data is **synthetic**. Upload your own loan book on the **Data** tab to analyse real numbers. Files are read for your session only.
 
